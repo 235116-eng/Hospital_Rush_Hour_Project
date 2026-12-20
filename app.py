@@ -385,7 +385,7 @@ hr {
 # Sidebar navigation
 with st.sidebar:
 
-    st.markdown("# 🏥 DHQ Hospital")
+    st.markdown("# DHQ Hospital")
     st.markdown("### Attock")
     st.markdown("---")
 
@@ -651,7 +651,7 @@ elif st.session_state.page == "Prediction":
 
             month = st.selectbox(
                 "Select Month",
-                list(range(1, 13))
+                list(range(1, 7))
             )
 
         predict_button = st.form_submit_button(
